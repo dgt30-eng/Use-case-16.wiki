@@ -6,8 +6,8 @@ Both the publication and subscription functionality require different access cer
 
 Below are the URLs with which each functionality is accessed:
 
-| Mode | urls | Description |
-| ----------- | ------------------------------------- | -------------------------------------------------- ----------------- |
+| Mode | urls | Description 
+| ----------- | ------------------------------------- | -------------------------------------------------- ----------------- 
 | Publication | https://pre.cmobility30.es/zbe | Client Integration Environment Endpoint for Publishing |
 
 

@@ -244,20 +244,11 @@ Information about the ***endpoint***:
 
 - Method: POST
 
-- URL: {baseUrl}/v1/zbeattr
+- URL: {baseUrl}/v1/zbeattr/{ine_cod}
 
 - Body:
   
-```json
-{
-"name": "Madrid",
-"city_ine": [28079,28002]
-}
-```
-Attribute| Description
---|--
-name|Name of the entity that manages the ZBE. It can be a City Council or entity, such as the Metropolitan Area of XXXXXX
-city_ine|Array with the INE codes of the municipalities it manages
+
 
 ### Create or update LEZ restriction information
 
@@ -300,20 +291,10 @@ Information about the ***endpoint***:
 
 - Method: POST
 
-- URL: {baseUrl}/v1/getzberestric
+- URL: {baseUrl}/v1/getzberestric/{ine_cod}
 
 - Body:
 
-```json
-{
-"name": "Madrid",
-"city_ine": [28079,28002]
-}
-```
-Attribute| Description
---|--
-name|Name of the entity that manages the ZBE. It can be a City Council or entity, such as the Metropolitan Area of XXXXXX
-city_ine|Array with the INE codes of the municipalities it manages
 
 All restrictions for that ZBE are returned
 

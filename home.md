@@ -322,3 +322,45 @@ All restrictions for that ZBE are returned
             ]
 }
 ```
+
+## Auxiliar tables
+
+For the decoding of the information of the different messages it is necessary to have some auxiliary tables with it.
+
+### Label Information
+
+Returns the last information of the labels that may be affected.
+
+Endpoint information ***endpoint***:
+
+- Method: GET
+
+- URL: {baseUrl}/v1/taux_labels
+
+- Body:
+
+All tags with their associated identifier are returned
+
+- Body:
+  
+```json
+[
+    {
+        "id": 1,
+        "label": "0"
+    },
+    {
+        "id": 2,
+        "label": "ECO"
+    },
+    {
+        "id": 3,
+        "label": "C"
+    },
+    {
+        "id": 4,
+        "label": "B"
+    }
+]
+```
+

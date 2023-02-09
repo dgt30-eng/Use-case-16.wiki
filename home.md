@@ -364,3 +364,33 @@ All tags with their associated identifier are returned
 ]
 ```
 
+
+### Correspondence of INE codes with Municipalities
+
+Returns the last INE code associated with each Municipality.
+
+Information about ***endpoint***:
+
+- Method: GET
+
+- URL: {baseUrl}/v1/taux_ine
+
+- Body:
+
+All tags with their associated identifier are returned.
+
+- Body:
+  
+```json
+[
+    {
+        "id": 32003,
+        "descrip": "A Arnoia"
+    },
+    {
+        "id": 15007,
+        "descrip": "A Baña"
+    }
+
+]
+```

@@ -401,7 +401,7 @@ All information has been generated in this format to facilitate customer integra
 
 - Method: GET
 
-- URL: URL: {baseUrl}/v1/datex/getzberestric/{ine_cod}
+- URL: {baseUrl}/v1/zbedatex/{ine_cod}
 
 - Answer:
 

@@ -13,7 +13,7 @@ Publication | https://pre.cmobility30.es/zbe | Client Integration Environment En
 
 The functionalities are described below.
 
-## Pub
+## Publication
 
 This use case has a REST API for the publication (sending) of the data by the companies that so wish. Details of this can be found in the following sections:
 

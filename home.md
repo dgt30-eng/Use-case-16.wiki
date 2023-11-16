@@ -325,7 +325,7 @@ Information about the ***endpoint***:
 ```
 Attribute| Description
 --|--
-name|Name of the entity that manages the ZBE. It can be a City Council or entity, such as the Metropolitan Area of XXXXXX. The name should be the same as the name given in the ZBE information.
+name|Name of the entity that manages the ZBE. It can be a City Council or entity, such as the Metropolitan Area of XXXXXX. The name should be the same as the name given in the ZBE information when it is created through the following endpoint: "{baseUrl}/v1/zbeattr".
 city_ine|Array with the INE codes of the municipalities it manages
 affected_labels|Type of vehicles affected environmental labels
 access_conditions|ZBE access conditions

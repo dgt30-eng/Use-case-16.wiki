@@ -19,7 +19,7 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 - The general details to make a request:
 
-> [General Autenticación · (cmobility30.es)](https://gitlab.devops.cmobility30.es/dgt3.0_eng/general)
+> [General Autenticación · (cmobility30.es)](https://github.com/dgt30-eng/General/wiki)
 
 
 ### Information related to the attributes of the ZBE

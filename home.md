@@ -373,6 +373,30 @@ All restrictions for that ZBE are returned
 }
 ```
 
+### Examples using curl
+
+Different examples of the above methods using curl are shown below:
+
+* Request token
+
+`curl -s -X GET --cert vodafone.com.crt --key vodafone.com.key https://pre.cmobility30.es/zbe/v1/token -k`
+
+* Get list of ZBEs
+
+`curl -s -X GET --cert vodafone.com.crt --key vodafone.com.key -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJqdGkiOiJDTW9iaWxpdHkzLjAiLCJzdWIiOiJ2b2RhZm9uZS5jb20iLCJhdXRob3JpdGllcyI6WyJST0xFX1VTRVIiXSwiaWF0IjoxNzMzMzAzNzY2LCJleHAiOjE3MzMzOTAxNjZ9.Kfu5O9Vyf_fuAoK5GCGHcBEa2l8dYopsAwFlmqD70j5x4C2z3sculeVZBlHHsDgO9C5nyFUbiZtc69nuTxnyqA" https://pre.cmobility30.es/zbe/v1/listzbe -k`
+
+* Create a ZBE
+
+`curl -s -X POST --cert vodafone.com.crt --key vodafone.com.key -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJqdGkiOiJDTW9iaWxpdHkzLjAiLCJzdWIiOiJ2b2RhZm9uZS5jb20iLCJhdXRob3JpdGllcyI6WyJST0xFX1VTRVIiXSwiaWF0IjoxNzMzMzAzNzY2LCJleHAiOjE3MzMzOTAxNjZ9.Kfu5O9Vyf_fuAoK5GCGHcBEa2l8dYopsAwFlmqD70j5x4C2z3sculeVZBlHHsDgO9C5nyFUbiZtc69nuTxnyqA" -d '{"type":"Feature","geometry":{"type":"Polygon","coordinates":[[[-4.428130,36.728192],[-4.427996,36.728186],[-4.428018,36.728001],[-4.428144,36.728011],[-4.428139,36.728071],[-4.428043,36.728064],[-4.428036,36.728150],[-4.428133,36.728157],[-4.428130,36.728192]]]},"properties":{"name":"TEST soporte Malaga ZBE","city_ine":[29010],"excluded":false}}' https://pre.cmobility30.es/zbe/v1/zbeattr -k`
+
+* Create a restriction of a ZBE
+
+`curl -s -X POST --cert vodafone.com.crt --key vodafone.com.key -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJqdGkiOiJDTW9iaWxpdHkzLjAiLCJzdWIiOiJ2b2RhZm9uZS5jb20iLCJhdXRob3JpdGllcyI6WyJST0xFX1VTRVIiXSwiaWF0IjoxNzMzMzAzNzY2LCJleHAiOjE3MzMzOTAxNjZ9.Kfu5O9Vyf_fuAoK5GCGHcBEa2l8dYopsAwFlmqD70j5x4C2z3sculeVZBlHHsDgO9C5nyFUbiZtc69nuTxnyqA" -d '{"name": "TEST soporte Malaga ZBE","city_ine": [29010],"affected_labels": [1, 2, 3, 4, 5],"access_conditions": "condiciones definidas por el ayuntamiento","information_url": "https://movilidad.malaga.eu/es/servicios/zona-bajas-emisiones/","timetable":[["L","00:00:00","23:59:59"],["F","00:00:00","23:59:59"]],"start_time": "2024-12-05T00:00:00Z"}' https://pre.cmobility30.es/zbe/v1/zberestric -k`
+
+* Delete a ZBE
+
+`curl -s -X DELETE --cert vodafone.com.crt --key vodafone.com.key -H "Content-Type: application/json" -H "Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJqdGkiOiJDTW9iaWxpdHkzLjAiLCJzdWIiOiJ2b2RhZm9uZS5jb20iLCJhdXRob3JpdGllcyI6WyJST0xFX1VTRVIiXSwiaWF0IjoxNzMzMzAzNzY2LCJleHAiOjE3MzMzOTAxNjZ9.Kfu5O9Vyf_fuAoK5GCGHcBEa2l8dYopsAwFlmqD70j5x4C2z3sculeVZBlHHsDgO9C5nyFUbiZtc69nuTxnyqA" -d '{"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[-4.428130,36.728192],[-4.427996,36.728186],[-4.428018,36.728001],[-4.428144,36.728011],[-4.428139,36.728071],[-4.428043,36.728064],[-4.428036,36.728150],[-4.428133,36.728157],[-4.428130,36.728192]]]},"properties":{"name":"TEST soporte Malaga ZBE","city_ine":[29010],"excluded":false}}' https://pre.cmobility30.es/zbe/v1/zbeattr -k`
+
 ## Auxiliar tables
 
 For the decoding of the information of the different messages it is necessary to have some auxiliary tables with it.

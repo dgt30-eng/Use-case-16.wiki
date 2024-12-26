@@ -96,10 +96,10 @@ Attribute|Description
 --|--
 Type|Geometry Type
 name|Name of the entity that manages the ZBE. It can be a City Council or entity, such as the Metropolitan Area of XXXXXX
-city_ine|Array with the INE codes of the municipalities it manages
+city_ine|Array with the INE codes of the municipalities it manages *
 excluded|Indicates if the geometry is excluded from the ZBE, since it is within it but the traffic is allowed
 
-
+\* **Note: The city_ine array must contain only a single INE code.**
 
 ### Information regarding the information on the restriction 
 ```json
@@ -116,13 +116,14 @@ excluded|Indicates if the geometry is excluded from the ZBE, since it is within 
 Attribute| Description
 --|--
 name|Name of the entity that manages the ZBE. It can be a City Council or entity, such as the Metropolitan Area of XXXXXX
-city_ine|Array with the INE codes of the municipalities it manages
+city_ine|Array with the INE codes of the municipalities it manages *
 affected_labels|Type of vehicles affected environmental labels
 access_conditions|ZBE access conditions
 information_url|URL where ZBE information is described
 timetable|ZBE application timetable. This may be different for Weekdays “L”, or Holidays “F”
 start_time|Expected effective date
 
+\* **Note: The city_ine array must contain only a single INE code.**
 
 ## Errors
 
@@ -215,12 +216,14 @@ Information about the ***endpoint***:
 Attribute| Description
 --|--
 name|Name of the entity that manages the ZBE. It can be a City Council or entity, such as the Metropolitan Area of XXXXXX
-city_ine|Array with the INE codes of the municipalities it manages
+city_ine|Array with the INE codes of the municipalities it manages *
 affected_labels|Type of vehicles affected environmental labels
 access_conditions|ZBE access conditions
 information_url|URL where ZBE information is described
 timetable|ZBE application timetable. This may be different for Weekdays “L”, or Holidays “F”
 start_time|Expected effective date
+
+\* **Note: The city_ine array must contain only a single INE code.**
 
 ### Deleting the attributes of a ZBE
 
@@ -326,12 +329,14 @@ Information about the ***endpoint***:
 Attribute| Description
 --|--
 name|Name of the entity that manages the ZBE. It can be a City Council or entity, such as the Metropolitan Area of XXXXXX. The name should be the same as the name given in the ZBE information when it is created through the following endpoint: "{baseUrl}/v1/zbeattr".
-city_ine|Array with the INE codes of the municipalities it manages
+city_ine|Array with the INE codes of the municipalities it manages *
 affected_labels|Type of vehicles affected environmental labels
 access_conditions|ZBE access conditions
 information_url|URL where ZBE information is described
 timetable|ZBE application timetable. This may be different for Weekdays “L”, or Holidays “F”
 start_time|Expected effective date
+
+\* **Note: The city_ine array must contain only a single INE code.**
 
 ### Obtaining restriction information from a ZBE
 

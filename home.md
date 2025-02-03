@@ -439,6 +439,10 @@ All tags with their associated identifier are returned
     {
         "id": 4,
         "label": "B"
+    },
+    {
+        "id": 5,
+        "label": "Sin distintivo"
     }
 ]
 ```

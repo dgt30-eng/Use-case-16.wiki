@@ -346,7 +346,7 @@ Information about the ***endpoint***:
 
 - Method: POST
 
-- URL: {baseUrl}/v1/getzberestric/{ine_cod}
+- URL: {baseUrl}/v1/zberestric/{ine_cod}
 
 - Body:
 
